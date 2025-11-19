@@ -2,6 +2,8 @@
 
 This repository contains various samples for using OpenID4VP for the process of Strong Customer Authentication according to [Technical Specification 12](https://github.com/eu-digital-identity-wallet/eudi-doc-standards-and-technical-specifications/blob/main/docs/technical-specifications/ts12-electronic-payments-SCA-implementation-with-wallet.md).
 
+You may use the [SD-JWT Debugger](https://www.sdjwt.co/decode) to view the SD-JWT VC examples.
+
 ## Funding
 
 ![image](images/eu-cofunded.png)
