@@ -1,0 +1,27 @@
+{
+    "mandate_id": "c525e169-7e9b-4bb8-8c1e-6829cdd56e16",
+    "execution_date": "2025-11-19T12:52:48+00:00",
+    "reference": "4a5d041d-0e4d-4ae4-933e-9d6350e7218f",
+    "purpose": "By signing this mandate form, you authorise the payee to send instructions to your bank to debit your account and your bank to debit your account in accordance with the creditor's instructions",
+    "nbf": "2025-11-19T12:52:48+00:00",
+    "exp": "2026-05-19T12:52:48+00:00",
+    "payment": {
+        "transaction_id": "3fabeea2-56aa-455b-a4de-e7b846ae86b9",
+        "payee_id": "4751aa16-f303-4c3c-9996-9b0f9d0d9f9c",
+        "execution_date": "2025-11-19T10:17:49+00:00",
+        "amount": {
+            "value": 11.56,
+            "currency": "EUR"
+        },
+        "payee": "Super Store",
+        "recurring": {
+            "occurrences": 6,
+            "total_amount": {
+                "value": 69.36,
+                "currency": "EUR"
+            },
+            "min_distance": 30,
+            "variable_amount": false
+        }
+    }
+}

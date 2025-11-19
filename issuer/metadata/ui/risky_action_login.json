@@ -1,0 +1,32 @@
+{
+    "affirmative_action_label": [
+        {
+            "lang": "de",
+            "value": "Login bestätigen"
+        },
+        {
+            "lang": "en",
+            "value": "Confirm Login"
+        }
+    ],
+    "denial_action_label": [
+        {
+            "lang": "de",
+            "value": "Login verweigern"
+        },
+        {
+            "lang": "en",
+            "value": "Deny Login"
+        }
+    ],
+    "transaction_title": [
+        {
+            "lang": "de",
+            "value": "Freigabe Login Onlinebanking"
+        },
+        {
+            "lang": "en",
+            "value": "Confirm Access to Onlinebanking"
+        }
+    ]
+}

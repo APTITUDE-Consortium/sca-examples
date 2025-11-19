@@ -1,0 +1,148 @@
+{
+    "vct": "https://attestations.bank.com/sca",
+    "name": "Bank.com SCA Attestation",
+    "description": "Attestation used to perform Strong Customer Authentication according to PSD2",
+    "extends": "urn:eudi:sca:attestation:1",
+    "extends#integrity": "sha256-9cLlJNXN-TsMk-..5ca_xGgX3c1VLmXfh-WRL5",
+    "schema_uri": "https://attestations.bank.com/sca/schema",
+    "schema_uri#integrity": "sha256-o984vn819a48..5t0WRL5ca_xGgX3c1VLmXfh",
+    "transaction_data_types": {
+        "urn:eudi:sca:payment_authentication:1": {
+            "schema_uri": "urn:eudi:sca:payment_authentication:1",
+            "claims": [
+                {
+                    "path": [
+                        "payload",
+                        "transaction_id"
+                    ],
+                    "visualisation": 4,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Transaktionsnummer",
+                            "description": "Eindeutige Nummer der Transaktion"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Transaction ID",
+                            "description": "Unique identifier of the transaction"
+                        }
+                    ]
+                },
+                {
+                    "path": [
+                        "payload",
+                        "payee"
+                    ],
+                    "visualisation": 1,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Empfänger"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Payee"
+                        }
+                    ]
+                },
+                {
+                    "path": [
+                        "payload",
+                        "amount",
+                        "value"
+                    ],
+                    "visualisation": 1,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Betrag"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Amount"
+                        }
+                    ]
+                },
+                {
+                    "path": [
+                        "payload",
+                        "amount",
+                        "currency"
+                    ],
+                    "visualisation": 1,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Währung"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Currency"
+                        }
+                    ]
+                }
+            ],
+            "ui_labels_uri": "https://attestations.bank.com/sca/payment_authentication/ui.json"
+        },
+        "urn:eudi:sca:login_risk_transaction:1": {
+            "schema_uri": "urn:eudi:sca:login_risk_transaction:1",
+            "claims": [
+                {
+                    "path": [
+                        "payload",
+                        "transaction_id"
+                    ],
+                    "visualisation": 4,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Transaktionsnummer",
+                            "description": "Eindeutige Nummer der Transaktion"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Transaction ID",
+                            "description": "Unique identifier of the transaction"
+                        }
+                    ]
+                },
+                {
+                    "path": [
+                        "payload",
+                        "service"
+                    ],
+                    "visualisation": 1,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Service"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Service"
+                        }
+                    ]
+                },
+                {
+                    "path": [
+                        "payload",
+                        "action"
+                    ],
+                    "visualisation": 1,
+                    "display": [
+                        {
+                            "local": "de-DE",
+                            "label": "Aktion"
+                        },
+                        {
+                            "local": "en-GB",
+                            "label": "Action"
+                        }
+                    ]
+                }
+            ],
+            "ui_labels_uri": "https://attestations.bank.com/sca/risky_action/ui.json"
+        }
+    }
+}

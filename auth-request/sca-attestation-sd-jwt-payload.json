@@ -1,0 +1,23 @@
+{
+    "iss": "https://bank.com/",
+    "aud": "https://bank.com/",
+    "exp": 1883000000,
+    "nbf": 1718198433,
+    "iat": 1718198433,
+    "vct": "https://attestations.bank.com/sca",
+    "status": {
+        "status_list": {
+            "uri": "https://bank.com/status/1",
+            "idx": 15
+        }
+    },
+    "sub": "8D8AC610-566D-4EF0-9C22-186B2A5ED793",
+    "cnf": {
+        "jwk": {
+            "crv": "P-256",
+            "kty": "EC",
+            "x": "NASJ2ADuagOvraLf7O4VxcBMbantzL9dd0jpvMLnBfs",
+            "y": "OJY6pqCqRIzpEt78OXasWHGgqV5ZGre_3cHtpNH82gg"
+        }
+    }
+}

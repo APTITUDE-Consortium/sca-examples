@@ -1,0 +1,19 @@
+{
+    "transaction_id": "3fabeea2-56aa-455b-a4de-e7b846ae86b9",
+    "payee_id": "4751aa16-f303-4c3c-9996-9b0f9d0d9f9c",
+    "execution_date": "2025-11-19T10:17:49+00:00",
+    "amount": {
+        "value": 11.56,
+        "currency": "EUR"
+    },
+    "payee": "Super Store",
+    "recurring": {
+        "occurrences": 6,
+        "total_amount": {
+            "value": 69.36,
+            "currency": "EUR"
+        },
+        "min_distance": 30,
+        "variable_amount": false
+    }
+}

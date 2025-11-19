@@ -1,0 +1,42 @@
+{
+    "affirmative_action_label": [
+        {
+            "lang": "de",
+            "value": "Zahlung bestätigen"
+        },
+        {
+            "lang": "en",
+            "value": "Confirm Payment"
+        }
+    ],
+    "denial_action_label": [
+        {
+            "lang": "de",
+            "value": "Zahlung abbrechen"
+        },
+        {
+            "lang": "en",
+            "value": "Cancel Payment"
+        }
+    ],
+    "transaction_title": [
+        {
+            "lang": "de",
+            "value": "Zahlungsfreigabe"
+        },
+        {
+            "lang": "en",
+            "value": "Payment Confirmation"
+        }
+    ],
+    "security_hint": [
+        {
+            "lang": "de",
+            "value": "Achtung! Sie sind dabei eine Zahlung durchzuführen."
+        },
+        {
+            "lang": "en",
+            "value": "You are about to authorize a payment."
+        }
+    ]
+}

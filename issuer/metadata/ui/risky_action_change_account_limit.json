@@ -1,0 +1,32 @@
+{
+    "affirmative_action_label": [
+        {
+            "lang": "de",
+            "value": "Tageslimit ändern"
+        },
+        {
+            "lang": "en",
+            "value": "Change Daily Limit"
+        }
+    ],
+    "denial_action_label": [
+        {
+            "lang": "de",
+            "value": "Abbrechen"
+        },
+        {
+            "lang": "en",
+            "value": "Chancel"
+        }
+    ],
+    "transaction_title": [
+        {
+            "lang": "de",
+            "value": "Änderung Tageslimit freigeben"
+        },
+        {
+            "lang": "en",
+            "value": "Confirmation of change of your daily limit"
+        }
+    ]
+}

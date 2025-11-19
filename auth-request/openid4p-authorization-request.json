@@ -1,0 +1,88 @@
+{
+    "iss": "s6BhdRkqt3",
+    "aud": "https://wallet.example.com/authorize",
+    "iat": 1678886400,
+    "exp": 1678886520,
+    "jti": "27de213b-795b-4267-9f71-803fdddf40a1",
+    "client_id": "s6BhdRkqt3",
+    "redirect_uri": "[https://verifier.example.com/cb](https://verifier.example.com/cb)",
+    "response_mode": "direct_post",
+    "state": "af0ifjsldkjf",
+    "nonce": "n-0S6_WzA2Mj",
+    "scope": "openid profile credential_formats",
+    "response_type": "vp_token",
+    "transaction_data": {
+        "type": "urn:eudi:sca:payment_authentication:1",
+        "credential_ids": "sca-attestation",
+        "transaction_data_hashes_alg": "sha-256",
+        "payload": {
+            "transaction_id": "3fabeea2-56aa-455b-a4de-e7b846ae86b9",
+            "payee_id": "4751aa16-f303-4c3c-9996-9b0f9d0d9f9c",
+            "execution_date": "2025-11-19T10:17:49+00:00",
+            "amount": {
+                "value": 11.56,
+                "currency": "EUR"
+            },
+            "payee": "Super Store",
+            "recurring": {
+                "occurrences": 6,
+                "total_amount": {
+                    "value": 69.36,
+                    "currency": "EUR"
+                },
+                "min_distance": 30,
+                "variable_amount": false
+            }
+        }
+    },
+    "dcql_query": {
+        "credential_query": [
+            {
+                "id": "sca-attestation",
+                "format": "dc+sd-jwt",
+                "meta": {
+                    "vct_values": [
+                        "https://attestations.bank.com/sca"
+                    ]
+                },
+                "claims": [
+                    {
+                        "path": [
+                            "sub"
+                        ],
+                        "values": [
+                            "8D8AC610-566D-4EF0-9C22-186B2A5ED793"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "pid",
+                "format": "dc+sd-jwt",
+                "meta": {
+                    "vct_values": [
+                        "urn:eudi:pid:1"
+                    ]
+                },
+                "claims": [
+                    {
+                        "path": [
+                            "age_over_18"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "credential_sets": [
+            {
+                "options": [
+                    [
+                        "a2a",
+                        "pid"
+                    ]
+                ],
+                "required": true
+            }
+        ]
+    }
+}
