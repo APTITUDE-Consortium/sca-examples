@@ -11,6 +11,7 @@
             "idx": 15
         }
     },
+    "attestation_legal_category": "non-qualified-EAA",
     "sub": "8D8AC610-566D-4EF0-9C22-186B2A5ED793",
     "cnf": {
         "jwk": {
