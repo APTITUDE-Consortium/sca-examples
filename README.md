@@ -4,6 +4,32 @@ This repository contains various samples for using OpenID4VP for the process of 
 
 You may use the [SD-JWT Debugger](https://www.sdjwt.co/decode) to view the SD-JWT VC examples.
 
+## SCA Flows
+
+### Issuer Requested Flow
+
+#### High Level Flow
+
+```mermaid
+
+sequenceDiagram
+    autonumber
+    actor user as User<br/>aka Holder
+    participant wallet as Wallet 
+    participant psp as PSP<br/>aka Issuer & Verifier
+
+    Note over psp: Out-of-band payment initiation
+    psp ->> wallet: OpenID4VP auth request(dcql,transaction_data)
+    activate wallet
+    wallet ->> user: Show consent screen
+    user ->> user: review payment details
+    user ->> wallet: consent (Knowlege || Inherence)
+    wallet ->> wallet: Sign Verifiable Presentation
+    wallet -->> psp: OpenID4VP auth response(vp_token)
+    psp -->> wallet: redirect
+
+```
+
 ## Funding
 
 ![image](images/eu-cofunded.png)

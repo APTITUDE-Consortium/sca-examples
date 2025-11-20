@@ -2,7 +2,7 @@
     "vct": "https://attestations.bank.com/sca",
     "name": "Bank.com SCA Attestation",
     "description": "Attestation used to perform Strong Customer Authentication according to PSD2",
-    "extends": "urn:eudi:sca:attestation:1",
+    "extends": "urn:eudi:sca:1",
     "extends#integrity": "sha256-9cLlJNXN-TsMk-..5ca_xGgX3c1VLmXfh-WRL5",
     "schema_uri": "https://attestations.bank.com/sca/schema",
     "schema_uri#integrity": "sha256-o984vn819a48..5t0WRL5ca_xGgX3c1VLmXfh",
