@@ -30,6 +30,37 @@ sequenceDiagram
 
 ```
 
+### Third-Party Requested Flow
+
+#### High Level Flow
+```mermaid
+
+sequenceDiagram
+    autonumber
+    actor user as User<br/>aka Holder
+    participant wallet as Wallet 
+    participant merchant as Merchant
+    participant mpsp as Merchant PSP
+    participant psp as PSP<br/>aka Issuer & Verifier
+
+    user ->> merchant: initiate payment
+    merchant ->> mpsp: initiate payment
+    mpsp ->> wallet: OpenID4VP auth request(dcql,transaction_data)
+    activate wallet
+    wallet ->> user: Show consent screen
+    user ->> user: review payment details
+    user ->> wallet: consent (Knowlege || Inherence)
+    wallet ->> wallet: Sign Verifiable Presentation
+    wallet -->> mpsp: OpenID4VP auth response(vp_token)
+    Note over mpsp,psp: Payment scheme 
+    mpsp ->> psp: Transport(vp_token)
+    psp ->> psp: Verification
+    psp -->> mpsp: response(transaction result)
+    mpsp -->> merchant: response(transaction result)
+    merchant -->> wallet: redirect
+
+```
+
 ## Funding
 
 ![image](images/eu-cofunded.png)
