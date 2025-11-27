@@ -4,10 +4,7 @@
     "jti": "deeec2b0-3bea-4477-bd5d-e3462a709481",
     "nonce": "bUtJdjJESWdmTWNjb011YQ",
     "sd_hash": "Re-CtLZfjGLErKy3eSriZ4bBx3AtUH5Q5wsWiiWKIwY",
-    "authentication_factors": [
-        {"knowledge": "pin_6_or_more_digits"},
-        {"inherence": "key_in_remote_wscd"}
-    ],
+    "amr": ["mfa", "hwk", "pin" ],
     "transaction_data_hashes": [
         "OJcnQQByvV1iTYxiQQQx4dact-TNnSG-Ku_cs_6g55Q"
     ],
