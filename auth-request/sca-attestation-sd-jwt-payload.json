@@ -5,6 +5,7 @@
     "nbf": 1718198433,
     "iat": 1718198433,
     "vct": "https://attestations.bank.com/sca",
+    "vct#integrity": "sha256-9cLlJNXN-TsMk-..5ca_xGgX3c1VLmX",
     "status": {
         "status_list": {
             "uri": "https://bank.com/status/1",
